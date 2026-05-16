@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+} */
+
+:root{
+    /* ### Primary  */
+    --Red400: hsl(7, 99%, 70%);
+    --Yellow500: hsl(51, 100%, 49%);
+    --Green800-graphic-design-text: hsl(167, 40%, 24%);
+    --Blue800-photography-text: hsl(198, 62%, 26%);
+    --Green500-footer: hsl(168, 43%, 65%);
+    /* ### Neutral  */
+    --Grey950: hsl(212, 27%, 19%);
+    --Grey600: hsl(213, 9%, 39%);
+    --Grey550: hsl(232, 10%, 55%);
+    --Grey400: hsl(210, 4%, 67%);
+    --White: hsl(0, 100%, 100%);
+}
+
+/* body{
+    max-width: 1440px;
+    font-family: "Barlow", sans-serif;
+    font-size: 18px;
+} */
+
+/* header{
+    background-image: url(images/desktop/image-header.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+} */
+
+/* nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+} */
+
+/* .nav-links{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+} */
+
+/* .logo-image{
+    color: var(--White);
+    font-weight: 600;
+    display: flex;
+} */
+
+/* ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+} */
+
+/* ul li a{
+    color: var(--White);
+    font-weight: 600;
+    font-size: 14px;
+    transition: ease-in-out;
+} */
+
+/* ul li a:hover{
+    color: var(--Yellow500);
+} */
+
+/* button{
+    padding: 10px 20px;
+    background-color: var(--White);
+    outline: none;
+    border-radius: 50px;
+    border: 1px solid var(--White);
+    font-weight: 700;
+    transition: 0.3s;
+    cursor: pointer;
+} */
+
+/* button:hover{
+    background-color: var(--Yellow500);
+    border: 1px solid var(--Yellow500);
+} */
+
+/* .header-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+} */
+
+/* .header-container h2{
+    color: var(--White);
+    letter-spacing: 0.99px;
+    padding: 30px;
+} */
+
+/* .header-image img{
+    width: 20px;
+    position: absolute;
+    top: 150px;
+    
+} */
+
+.brand-content ,.audience-content, .graphic-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-content: center;
+    
+    
+}
+
+/* .left-container{
+    padding: 70px 90px;
+} */
+
+/* .left-container h3{
+    font-weight: 900;
+} */
+
+/* .left-container p{
+    font-size: 15px;
+    line-height: 1.4rem;
+    margin: 20px 0;
+    font-weight: 500;
+    color: var(--Grey950);
+    
+} */
+
+/* .left-container p a{
+    color: var(--Grey950);
+    font-size: 12px;
+    text-decoration: underline;
+    font-weight: 900;
+
+} */
+
+.right-container img{
+    width: 100%;
+}
+
+.graphic-container{
+   position: relative;
+}
+
+.graphic-content{
+    position: relative;
+}
+
+.graphic-card{
+    position: absolute;
+    top: 70%;
+    left: 50px;
+    padding: 0 60px;
+    text-align: center;
+}
+
+.graphic-card p{
+    font-size: 15px;
+    margin: 10px 0;
+    color: var(--Grey950);
+    font-weight: 400;
+}
+
+.graphic-container .graphic-content:nth-child(1){
+    background-image: url(images/desktop/image-graphic-design.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+}
+.graphic-container .graphic-content:nth-child(2){
+    background-image: url(images/desktop/image-photography.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+}
